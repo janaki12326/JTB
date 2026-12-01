@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .nav {
+            height: 40px;
+            background-color: rgb(3, 3, 121);
+            display: flex;
+            justify-content: space-between;
+            color: white;
+            align-items: center;
+            padding: 0 24px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 4px 16px;
+        }
+
+        .about {
+            height: 250px;
+            width: 300px;
+            border-radius: 8px;
+            background-color: hsla(216, 100%, 97%, 0.822);
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            padding: 8px 16px;
+            margin: auto;
+            margin-top: 8px;
+
+        }
+
+        .imgbox {
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: aqua;
+            overflow: hidden;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        .skill {
+            height: 100px;
+            width: 350px;
+            background-color: hsla(216, 100%, 97%, 0.822);
+            padding: 8px 16px;
+            margin: auto;
+            margin-top: 8px;
+            border-radius: 8px;
+        }
+
+        .contactForm {
+            
+            width: 400px;
+            background-color: hsla(216, 100%, 97%, 0.822);
+            margin: auto;
+            margin-top: 8px;
+            padding: 8px 10px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+
+            padding: 8px 16px;
+            gap: 8px;
+        }
+
+        button {
+            background-color: rgb(22, 22, 179);
+            color: white;
+            padding: 6px 10px;
+            border-radius: 4px;
+            border: 2 solid rgb(21, 17, 223);
+        }
+
+        .footer {
+            height: 40px;
+            background-color: rgb(7, 7, 97);
+            display: flex;
+            justify-content: space-around;
+            color: white;
+            align-items: center;
+        }
+        .form-group input[type='text']{
+            width: 60%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">Janaki
+        </div>
+        <div class="navitem">
+            <a href="">About</a>
+            <a href="">Skills</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="about">
+            <div class="imgbox">
+                <img src="me.jpeg" alt="janaki">
+            </div>
+            <h2>Janaki Bhagat</h2>
+            <p>Aspiring Web Developer , Janakpur </p><br>
+            <p align="center">I am <strong>learning full-stack web development</strong> at Janakpur Bootcamp I enjoy
+                building things and . I am especially interested in <mark>Frontend design.</mark></p>
+        </div>
+
+        <div class="skill">
+            <h2>Skills I'm learning</h2><br>
+            <ol>
+                <li>HTML structure & semantic tags</li>
+                <li>CSS selectors, colors & the box model</li>
+                <li>Flexbox Layout</li>
+            </ol>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Me</h2>
+            <form action="" class="contactForm">
+               
+                <div class="form-group">
+                     <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your Name">
+                </div>
+
+               <div class="form-group">
+                 <label for="email">Email</label>
+                <input type="text" id="email" placeholder="you@example.com">
+               </div>
+
+                <label for="msg">Message</label>
+                <textarea name="" id="" placeholder="send message"></textarea>
+                <button>Send</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy; 2026 Janaki Bhagat.Designed With Clarity,Janakpur Tech Bootcamp</p>
+
+    </div>
+
+</body>
+
+</html>

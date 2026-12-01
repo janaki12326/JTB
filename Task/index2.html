@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janaki | Projects</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f7f8fa;
+      color: #152337;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      height: 50px;
+      padding: 0 24px;
+      background: #203f8d;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header strong {
+      font-size: 16px;
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+    }
+
+    nav a,
+    .project a {
+      color: #06378a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      font-size: 14px;
+    }
+
+    main {
+      width: min(900px, calc(100% - 32px));
+      margin: 42px auto 60px;
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 24px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .project {
+      width: calc(50% - 10px);
+      padding: 14px;
+      text-align: center;
+      background: white;
+      border: 1px solid #dce0e6;
+      border-radius: 8px;
+    }
+
+    .project.featured {
+      width: 100%;
+    }
+
+    .project img {
+      display: block;
+      width: 100%;
+      height: 273px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .project.featured img {
+      height: 580px;
+    }
+
+    .project h3 {
+      margin: 12px 0 6px;
+      font-size: 16px;
+    }
+
+    .project p {
+      margin: 0 0 12px;
+      color: #34445a;
+      font-size: 14px;
+    }
+
+    .project a {
+      font-size: 14px;
+    }
+
+    .skills {
+      width: 400px;
+      max-width: 100%;
+      margin: 36px auto 0;
+    }
+
+    .skills h2 {
+      margin-bottom: 16px;
+      font-size: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #203f8d;
+      color: white;
+    }
+
+    td {
+      border-bottom: 1px solid #dce0e6;
+    }
+
+    footer {
+      padding: 16px;
+      background: #203f8d;
+      color: white;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 0 16px;
+      }
+
+      main {
+        margin-top: 30px;
+      }
+
+      .project {
+        width: 100%;
+      }
+
+      .project img {
+        height: 220px;
+      }
+
+      .project.featured img {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <strong>Janaki Bhagat</strong>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="projects">
+      <h1>Projects</h1>
+
+      <div class="projects">
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=85" alt="Cat wearing sunglasses">
+          <h3>Profile Page</h3>
+          <p>Semantic HTML, a table and a contact form.</p>
+          <a href="#">View project</a>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=85" alt="Cat wearing sunglasses">
+          <h3>Café Menu Page</h3>
+          <p>A Flexbox menu grid with a positioned badge.</p>
+          <a href="#">View project</a>
+        </article>
+
+        <article class="project featured">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1600&q=85" alt="Cat wearing sunglasses">
+          <h3>Pricing Page</h3>
+          <p>A 3-card Flexbox row with a featured plan.</p>
+          <a href="#">View project</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <h2>Skills &amp; tech stack</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Area</th>
+            <th>Comfort level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML structure</td>
+            <td>Strong</td>
+          </tr>
+          <tr>
+            <td>CSS box model</td>
+            <td>Strong</td>
+          </tr>
+          <tr>
+            <td>Flexbox layout</td>
+            <td>Learning</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Janaki Bhagat · Day 1–4 review build, Janakpur Bootcamp
+  </footer>
+</body>
+</html>

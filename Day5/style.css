@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+.nav{
+    background-color: rgb(5, 5, 145);
+    height:50px;
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav a{
+    color:white;
+    text-decoration: none;
+    padding: 6px 18px;
+}
+
+.nav button , .hero button{
+    border: none;
+            background-color: white;
+            padding: 4px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 1px solid black;
+            font-size: 16px;
+              
+
+}
+
+.nav a:hover{
+    background-color: rgb(102, 50, 245);
+}
+
+.hero{
+    height:450px;
+    background-color: rgb(42, 42, 245);
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    padding: 8px 16px;
+    gap:16px;
+    font-family: cursive;
+    
+}
+.picture{
+    height:250px;
+    width:250px;
+    border-radius: 8px;
+    border-radius: 50%;
+    overflow: hidden;
+    justify-content: right;
+   
+    
+}
+
+.hero img{
+    width:100%;
+}
+.hero .title{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.hero .detail{
+    text-align: center;
+}
+
+.hero button:hover{
+    background-color: rgb(42, 42, 245);
+    border: 1px solid white;
+    color: white;
+
+}
+
+table{
+    width:80%;
+    margin:0 auto;
+}
+
+tr,td,th,table{
+    
+    border: 1px solid black;
+    border-collapse: collapse;
+
+}
+
+th,td{
+    padding:4px 16px;
+}
+
+table tr:first-child{
+    background-color: blue;
+    color: white;
+}
+
+table tr:nth-child(2n){
+    background-color: #d3d3d3;
+}
+
+table tr:last-child{
+    text-align: center;
+    background-color: blue;
+    color: white;
+}
+
+.contact {
+            margin-top: 80px;
+        }
+
+        .contact form {
+            width: 300px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            font-size: 18px;
+            gap: 4px;
+
+            background-color: #734efca8;
+            padding: 16px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        
+
+        form input,
+        form textarea {
+            border: 1px solid #2b1eec;
+            padding: 6px 12px;
+            border-radius: 8px;
+            margin-bottom: 4px;
+        }
+
+        .submitBtn{
+            /* background-color: rgb(56, 56, 142); */
+            /* color: white; */
+            margin-top: 8px;
+            font-size: 18px;
+
+        }
+        .contact{
+            background-color: rgb(47, 13, 236);
+        }

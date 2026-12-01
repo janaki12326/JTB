@@ -1,0 +1,35 @@
+*{
+    margin:4px;
+    padding: 0px;
+}
+body{
+    background-color: aquamarine;
+}
+.main{
+    height: 300px;
+    width:350px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.photo{
+    height: 150px;
+    width:150px;
+    background-color: rgb(231, 159, 50);
+    border-radius: 16px;
+    overflow: hidden;
+    border-radius: 50%; 
+    margin: 0;
+    object-fit: cover;
+    
+}
+img{
+    width: 100%;
+}
+
+button{
+    background-color: blue;
+    font-size: 18px;
+    color:#ffffff;
+}
