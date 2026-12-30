@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>btn</title>
+</head>
+
+<body>
+    <h1>This is magical Text.</h1>
+    <button onClick="btncolor()">Change color</button>
+    <button onmouseenter="btnbgcolor()">Change background</button>
+    <button onClick="btnsize()">Change font size</button>
+
+    <script>
+        let h1el = document.querySelector("h1");
+
+        function btncolor() {
+            h1el.style.color = "red";
+        }
+
+        function btnbgcolor() {
+            h1el.style.backgroundColor = "yellow";
+        }
+
+        function btnsize() {
+            h1el.style.fontSize = "40px";
+        } 
+    </script>
+</body>
+
+</html>

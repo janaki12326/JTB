@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list</title>
+</head>
+
+<body>
+
+    <input type="text" id="namebox">
+    <button onclick="list()">submit</button>
+    <h2>Names List</h2>
+    <ol id="namelist">
+        
+    </ol>
+
+    <script>
+        function list() {
+            console.log("list");
+            let nameel = document.getElementById("namebox");
+            let name = nameel.value;
+            console.log(name);
+
+            let listel = document.getElementById("namelist");
+            let liel = document.createElement("li");
+            liel.textContent = name;
+            listel.append(liel);
+
+            nameel.value = " ";
+            
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="flex justify-center items-center h-screen font-serif">
+    <div class="w-100 h-100 bg-red-500 rounded-2xl px-8 py-8 text-white">
+        <h1 id="text" align="center" class="text-2xl">Welcome Stranger !</h1><br>
+        First Name: <input type="text" id="first" placeholder="Enter First name" class="border px-2 w-60"><br><br>
+        Last Name: <input type="text" id="second" placeholder="Enter Last name" class="border px-2 w-60"><br><br>
+        <button onclick="greet()" class="bg-yellow-400 w-40 text-2xl text-black ml-24">Greet</button><br><br>
+        Change font color: <input type="text" id="fcolor" placeholder="Enter color name" class="border px-2 w-40"><br><br>
+        <button onclick="change()" class="bg-yellow-400 w-40 text-2xl text-black ml-24">Change</button><br><br>
+
+    </div>
+
+
+    <script>
+        function greet() {
+            console.log("greetings: ");
+            let inel = document.getElementById("first");
+            let Fname = inel.value;
+            
+            let in2el = document.getElementById("second");
+            let Sname = in2el.value;
+
+            let h1El = document.getElementById("text");
+            h1El.innerText = `Welcome ${Fname} ${Sname}! `;
+
+            inel.value="";
+            in2el.value="";
+        }
+        function change() {
+            console.log("color change");
+            let in3el =document.getElementById("fcolor");
+            console.log(in3el);
+
+            let colorn =in3el.value;
+            console.log(colorn)
+
+
+            let h1El = document.getElementById("text");
+            h1El.style.color =colorn;
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

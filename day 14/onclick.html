@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onclick</title>
+</head>
+<body>
+    <p id="text">This is text</p>
+    <button onclick="btnclick()">Click me </button>
+
+    <script>
+        function btnclick(){
+            console.log("you click me");
+            let textEl =document.getElementById("text");
+            textEl.innerText ="welcome";
+            textEl.style.color ="brown";    
+        }
+
+    </script>
+</body>
+</html>

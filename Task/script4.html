@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color the Cards</title>
+  <style>
+    .card {
+      padding: 16px;
+      border-radius: 8px;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+
+    .red {
+      color: #c0392b;
+      background: #fdecea;
+    }
+
+    .blue {
+      color: #2463a6;
+      background: #eaf2fc;
+    }
+
+    .orange {
+      color: #a65308;
+      background: #fff0df;
+    }
+  </style>
+</head>
+<body>
+  <p class="card">Card One</p>
+  <p class="card">Card Two</p>
+  <p class="card">Card Three</p>
+
+  <script>
+    const cards = document.querySelectorAll(".card");
+
+    cards[0].classList.add("red");
+    cards[1].classList.add("blue");
+    cards[2].classList.add("orange");
+
+    console.log(cards.length);
+  </script>
+</body>
+</html>
